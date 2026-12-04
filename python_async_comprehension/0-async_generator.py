@@ -6,7 +6,7 @@ import random
 from typing
 
 
-async def async_generator() -> typing.AsyncGenerator[float, None, None]:
+async def async_generator() -> AsyncGenerator[float, None]:
     """Yield ten random numbers asynchronously."""
     for i in range(10):
         await asyncio.sleep(1)
