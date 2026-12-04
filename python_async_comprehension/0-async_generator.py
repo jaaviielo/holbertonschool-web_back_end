@@ -1,4 +1,4 @@
-u#!/usr/bin/env python3
+#!/usr/bin/env python3
 """Module that defines an asynchronous generator yielding random numbers."""
 import asyncio
 import random
